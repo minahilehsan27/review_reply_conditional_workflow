@@ -56,6 +56,4 @@ Open `review_reply.ipynb` in VS Code, select the `.venv` Python interpreter as t
 - Handling positive and negative reviews with different node paths.
 - Compiling and invoking a LangGraph workflow.
 
-## Keep credentials private
 
-Never commit `.env` or paste an API key into the notebook. The `.gitignore` excludes `.env`, virtual environments, and Python cache files; commit `.env.example` instead. Review `git status` before committing to confirm no credentials or other private data are staged.
